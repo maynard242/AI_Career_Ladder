@@ -39,7 +39,7 @@ cd AI_Career_Ladder
 cd career_framework/nextjs_space
 
 # Install dependencies
-npm install --legacy-peer-deps
+npm install
 
 # Start the presentation
 npm run dev
@@ -84,7 +84,7 @@ For detailed information, see:
 
 ```bash
 # Install dependencies
-npm install --legacy-peer-deps
+npm install
 
 # Start development server
 npm run dev
@@ -109,7 +109,7 @@ lsof -ti:3000 | xargs kill -9
 ```bash
 # Reinstall dependencies
 rm -rf node_modules package-lock.json
-npm install --legacy-peer-deps
+npm install
 ```
 
 ## 💻 System Requirements

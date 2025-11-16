@@ -27,10 +27,8 @@ cd AI_Career_Ladder/career_framework/nextjs_space
 ### 2. Install Dependencies
 
 ```bash
-npm install --legacy-peer-deps
+npm install
 ```
-
-> **Note:** We use `--legacy-peer-deps` due to some peer dependency conflicts in the current package versions. This is safe and normal for this project.
 
 ### 3. Start the Development Server
 
@@ -169,7 +167,7 @@ npm run dev -- -p 3001
 ```bash
 # Clear node_modules and reinstall
 rm -rf node_modules package-lock.json
-npm install --legacy-peer-deps
+npm install
 ```
 
 ### Build Errors

@@ -9,7 +9,7 @@ A comprehensive career framework for AI professionals in government technology, 
 **TL;DR:**
 ```bash
 cd career_framework/nextjs_space
-npm install --legacy-peer-deps
+npm install
 npm run dev
 # Open http://localhost:3000
 ```
