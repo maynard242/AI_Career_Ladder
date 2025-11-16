@@ -37,10 +37,11 @@ Content Breakdown:
     ]
     Technical_Expectations: [
       "Deep expertise in ML algorithms and modern frameworks (TensorFlow, PyTorch, etc.)",
+      "Advanced Gen AI/LLM capabilities: RAG architecture, vector search, fine-tuning (LoRA/QLoRA), prompt optimization",
       "Proficient in distributed computing and big data technologies (Spark, Hadoop)",
       "Strong software engineering practices (testing, CI/CD, monitoring)",
       "Experience with MLOps and model lifecycle management",
-      "Ability to design scalable, production-grade ML systems"
+      "Ability to design scalable, production-grade ML/LLM systems"
     ]
     Leadership_Expectations: [
       "Mentor 2-4 junior team members actively",
@@ -49,7 +50,7 @@ Content Breakdown:
       "Build consensus across teams on technical decisions"
     ]
     Impact_Scope: "Projects affecting multiple teams or major product areas; contributions visible across department"
-    Typical_Projects: "Multi-month ML platforms, recommendation systems, predictive analytics for business-critical functions, research-to-production pipelines"
+    Typical_Projects: "Multi-month ML platforms, LLM-powered applications with RAG, recommendation systems, predictive analytics for business-critical functions, research-to-production pipelines, Gen AI chatbots/agents"
   - Creative Brief: Large slate-800 card with blue-600 left border. Level badge and title prominent. Overview in text-2xl italic for context. Sections with clear headers in text-3xl and bulleted lists in text-xl. Use checkmark icons for lists. Professional and detailed.
 
 - Block 3:
@@ -61,6 +62,8 @@ Content Breakdown:
     Icon: "CheckCircle"
     Technical_Competencies: [
       "Advanced ML/DL",
+      "Gen AI/LLM Systems",
+      "RAG & Vector DBs",
       "System Design",
       "Cloud Architecture",
       "MLOps & Production",

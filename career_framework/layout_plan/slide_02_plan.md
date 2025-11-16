@@ -24,10 +24,11 @@ Content Breakdown:
     Section_Title: "Primary Objectives"
     Icon: "Target"
     Items: [
-      "Establish clear career progression paths for AI professionals",
-      "Align with global tech industry standards (Google, Thoughtworks)",
+      "Establish clear career progression paths for AI professionals across 6 distinct roles",
+      "Align with global tech industry standards (Google, OpenAI, Microsoft, Anthropic)",
+      "Integrate Generative AI and LLM competencies at all levels",
       "Support both technical expertise and leadership development",
-      "Enable competitive talent acquisition and retention",
+      "Enable competitive talent acquisition and retention in the Gen AI era",
       "Provide transparent assessment and advancement criteria"
     ]
   - Creative Brief: Section title in text-4xl with target icon, blue accent. List items in text-xl with checkmark icons. Clean, scannable format with consistent spacing.
@@ -42,9 +43,10 @@ Content Breakdown:
     Items: [
       "Merit-based progression focused on impact and capability",
       "Dual track system: Individual Contributor & Management",
-      "Continuous learning and skill development emphasis",
-      "Flexible, non-linear career advancement opportunities",
-      "Regular calibration against industry benchmarks"
+      "Role-specific competencies: distinct paths for Data Engineers, ML Engineers, Gen AI Engineers, Data Scientists, Researchers, and MLOps Engineers",
+      "Continuous learning emphasis with Gen AI/LLM skill development at all levels",
+      "Flexible, non-linear career advancement across role boundaries",
+      "Regular calibration against rapidly evolving industry benchmarks"
     ]
   - Creative Brief: Section title in text-4xl with lightbulb icon, emerald accent. List items in text-xl with star icons. Mirror formatting of objectives section.
 
