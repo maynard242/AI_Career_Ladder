@@ -20,17 +20,17 @@ export default function Slide1() {
         <h1 className="text-7xl font-bold text-white">
           AI Career Framework
         </h1>
-        <h2 className="text-5xl text-blue-400 mt-6">
-          Data Scientists, AI Engineers & AI Researchers
+        <h2 className="text-4xl text-blue-400 mt-6">
+          Data Engineers • Data Scientists • ML Engineers • Gen AI Engineers • AI Researchers • MLOps Engineers
         </h2>
         <h3 className="text-3xl opacity-80 mt-8">
           Government Technology Agency
         </h3>
         <p className="text-2xl opacity-60 mt-4">
-          Based on Tech Industry Standards
+          Updated for Generative AI Era | Based on Tech Industry Standards
         </p>
         <p className="text-2xl opacity-80 mt-4">
-          Version 1.0 | 2024
+          Version 2.0 | 2025
         </p>
       </div>
     </div>

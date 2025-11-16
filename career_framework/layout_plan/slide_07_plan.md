@@ -13,8 +13,8 @@ Content Breakdown:
   - Placement: Header section
   - Component Schema: "Section Header"
   - Content:
-    Title: "Senior Level (L6) - Staff Data Scientist / AI Engineer"
-    Subtitle: "Multi-team technical leadership and strategic influence"
+    Title: "Senior Level (L6) - Staff Roles Across Specializations"
+    Subtitle: "Multi-team technical leadership and strategic influence (Data Scientist • Gen AI Engineer • ML Engineer • MLOps Engineer • AI Researcher)"
   - Creative Brief: Header with purple-500 accent signaling senior IC level. Subtitle emphasizes expanded scope.
 
 - Block 2:
@@ -48,9 +48,10 @@ Content Breakdown:
     ]
     Technical_Excellence: [
       "Expert in ML/DL algorithms and optimization",
-      "Proven track record of production ML systems at scale",
+      "Advanced Gen AI expertise: LLM fine-tuning, complex RAG systems, agent architectures",
+      "Proven track record of production ML/LLM systems at scale",
       "Deep understanding of statistical inference and causal analysis",
-      "Thought leader in specialized domain (NLP, computer vision, etc.)"
+      "Thought leader in specialized domain (NLP, computer vision, Gen AI, etc.)"
     ]
     Organizational_Impact: [
       "Influence spans 3-5 teams or entire department",
@@ -80,10 +81,11 @@ Content Breakdown:
       "Champion engineering best practices in ML development"
     ]
     Technical_Excellence: [
-      "Expert in distributed systems and ML infrastructure",
-      "Deep knowledge of ML frameworks and serving systems",
+      "Expert in distributed systems and ML/LLM infrastructure",
+      "Deep knowledge of ML frameworks, LLM serving systems (vLLM, TGI), and vector databases",
       "Strong software engineering and system design skills",
-      "Proficient in performance optimization and cost management"
+      "Proficient in performance optimization, cost management, and LLM inference optimization",
+      "Experience with GPU orchestration and LLM deployment at scale"
     ]
     Organizational_Impact: [
       "ML infrastructure serves multiple product teams",

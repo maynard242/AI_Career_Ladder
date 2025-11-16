@@ -28,25 +28,25 @@ Content Breakdown:
     Stages: [
       {
         "Level": "L3-L4: Foundation",
-        "Core_Skills": ["Python/R programming", "SQL & databases", "Statistics fundamentals", "Basic ML (scikit-learn)", "Data visualization", "Git & version control", "Jupyter notebooks"],
+        "Core_Skills": ["Python/R programming", "SQL & databases", "Statistics fundamentals", "Basic ML (scikit-learn)", "LLM API usage & basic prompting", "Embeddings & vector concepts", "Data visualization", "Git & version control", "Jupyter notebooks"],
         "Learning_Focus": "Build solid foundation in core data science tools and methods",
         "Time_Investment": "Daily coding practice, online courses, team projects"
       },
       {
         "Level": "L5: Advanced Practice",
-        "Core_Skills": ["Deep Learning (TensorFlow/PyTorch)", "Advanced statistics & experimentation", "Big data tools (Spark)", "Cloud platforms (AWS/GCP/Azure)", "MLOps & deployment", "API development", "Advanced feature engineering"],
+        "Core_Skills": ["Deep Learning (TensorFlow/PyTorch)", "RAG systems & vector databases", "Prompt engineering & optimization", "Fine-tuning (LoRA/QLoRA)", "LangChain/LlamaIndex", "Advanced statistics & experimentation", "Big data tools (Spark)", "Cloud platforms (AWS/GCP/Azure)", "MLOps & deployment", "API development"],
         "Learning_Focus": "Develop production ML capabilities and cloud expertise",
         "Time_Investment": "Production projects, certifications, mentoring others"
       },
       {
         "Level": "L6: Specialization",
-        "Core_Skills": ["Domain specialization (NLP/CV/RL)", "Distributed systems", "ML infrastructure design", "Research methodology", "System architecture", "Performance optimization", "Model interpretability"],
+        "Core_Skills": ["Domain specialization (NLP/CV/RL/Gen AI)", "LLM agent architectures", "Custom LLM training pipelines", "Multi-modal AI systems", "Distributed systems", "ML/LLM infrastructure design", "Research methodology", "System architecture", "Performance optimization", "Model interpretability"],
         "Learning_Focus": "Become expert in specialized domain while broadening system knowledge",
         "Time_Investment": "Deep research, conference papers, platform building"
       },
       {
         "Level": "L7+: Strategic Mastery",
-        "Core_Skills": ["Technology strategy", "Emerging tech evaluation", "Cross-domain synthesis", "Technical leadership", "Industry foresight", "Standards & best practices", "Innovation frameworks"],
+        "Core_Skills": ["Technology strategy", "Gen AI/LLM strategy & roadmap", "Emerging tech evaluation", "Cross-domain synthesis", "Technical leadership", "Industry foresight", "Standards & best practices", "Innovation frameworks"],
         "Learning_Focus": "Strategic technology vision and organizational technical leadership",
         "Time_Investment": "Industry engagement, thought leadership, organizational transformation"
       }

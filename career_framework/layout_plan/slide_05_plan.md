@@ -35,6 +35,7 @@ Content Breakdown:
     ]
     Key_Skills: {
       "Technical": ["Python", "SQL", "Basic ML (scikit-learn)", "Data visualization", "Git/version control"],
+      "Gen AI Fundamentals": ["Using LLM APIs (OpenAI, Anthropic)", "Basic prompt engineering", "Understanding of transformers", "Embeddings concepts"],
       "Analytical": ["Statistical analysis", "Exploratory data analysis", "A/B testing fundamentals"],
       "Soft Skills": ["Communication", "Collaboration", "Curiosity", "Learning agility"]
     }
@@ -65,6 +66,7 @@ Content Breakdown:
     ]
     Key_Skills: {
       "Technical": ["Advanced Python", "TensorFlow/PyTorch basics", "MLOps fundamentals", "Cloud platforms (AWS/Azure/GCP)", "API development"],
+      "Gen AI/LLM": ["Prompt engineering & optimization", "RAG basics", "Vector databases (Pinecone/Weaviate)", "Fine-tuning concepts", "LangChain/LlamaIndex"],
       "Analytical": ["Advanced statistics", "Experiment design", "Model optimization", "Feature selection"],
       "Soft Skills": ["Stakeholder communication", "Project management", "Mentoring", "Problem decomposition"]
     }

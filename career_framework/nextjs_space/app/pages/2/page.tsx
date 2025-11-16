@@ -21,11 +21,15 @@ export default function Slide2() {
             <ul className="space-y-4 text-xl">
               <li className="flex items-start gap-3">
                 <span className="text-blue-400 mt-1">✓</span>
-                <p>Establish clear career progression paths for AI professionals</p>
+                <p>Establish clear career progression paths for AI professionals across 6 distinct roles</p>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-blue-400 mt-1">✓</span>
-                <p>Align with global tech industry standards (Google, Thoughtworks)</p>
+                <p>Align with global tech industry standards (Google, OpenAI, Microsoft, Anthropic)</p>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="text-blue-400 mt-1">✓</span>
+                <p>Integrate Generative AI and LLM competencies at all levels</p>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-blue-400 mt-1">✓</span>
@@ -33,7 +37,7 @@ export default function Slide2() {
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-blue-400 mt-1">✓</span>
-                <p>Enable competitive talent acquisition and retention</p>
+                <p>Enable competitive talent acquisition and retention in the Gen AI era</p>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-blue-400 mt-1">✓</span>
@@ -59,15 +63,19 @@ export default function Slide2() {
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-emerald-400 mt-1">★</span>
-                <p>Continuous learning and skill development emphasis</p>
+                <p>Role-specific competencies: distinct paths for Data Engineers, ML Engineers, Gen AI Engineers, Data Scientists, Researchers, and MLOps Engineers</p>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-emerald-400 mt-1">★</span>
-                <p>Flexible, non-linear career advancement opportunities</p>
+                <p>Continuous learning emphasis with Gen AI/LLM skill development at all levels</p>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-emerald-400 mt-1">★</span>
-                <p>Regular calibration against industry benchmarks</p>
+                <p>Flexible, non-linear career advancement across role boundaries</p>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="text-emerald-400 mt-1">★</span>
+                <p>Regular calibration against rapidly evolving industry benchmarks</p>
               </li>
             </ul>
           </div>

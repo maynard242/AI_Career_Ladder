@@ -17,10 +17,10 @@ Content Breakdown:
   - Component Schema: "Cover Title"
   - Content:
     Main_Title: "AI Career Framework"
-    Subtitle: "Data Scientists, AI Engineers & AI Researchers"
+    Subtitle: "Data Engineers • Data Scientists • ML Engineers • Gen AI Engineers • AI Researchers • MLOps Engineers"
     Organization: "Government Technology Agency"
-    Context: "Based on Tech Industry Standards"
-    Version: "Version 1.0 | 2024"
+    Context: "Updated for Generative AI Era | Based on Tech Industry Standards"
+    Version: "Version 2.0 | 2025"
   - Creative Brief: Modern, authoritative government-enterprise aesthetic. Main title in text-8xl bold white. Subtitle in text-5xl with blue accent. Organization in text-3xl with opacity-80. Context in text-2xl with opacity-60. Clean vertical stack with generous spacing. Professional and trustworthy.
 
 - Block 2:

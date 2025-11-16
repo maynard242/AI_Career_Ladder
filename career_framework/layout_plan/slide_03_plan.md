@@ -14,7 +14,7 @@ Content Breakdown:
   - Component Schema: "Section Header"
   - Content:
     Title: "Career Track Overview"
-    Subtitle: "Individual Contributor vs Management Paths"
+    Subtitle: "Individual Contributor vs Management Paths | 6 Technical Role Categories"
   - Creative Brief: Title in text-6xl bold white, subtitle in text-3xl opacity-80. Centered with spacing between.
 
 - Block 2:
@@ -34,12 +34,12 @@ Content Breakdown:
       "Cross-organizational Technical Impact"
     ]
     Key_Roles: {
-      "L3-L4": "Data Scientist I/II",
-      "L5": "Senior Data Scientist",
-      "L6": "Staff Data Scientist",
+      "L3-L4": "Data Engineer I/II, Data Scientist I/II, ML Engineer I/II",
+      "L5": "Senior (Data Engineer/Scientist/ML Engineer/Gen AI Engineer)",
+      "L6": "Staff (specialized role category)",
       "L7": "Senior Staff",
       "L8": "Principal",
-      "L9-L11": "Distinguished Engineer/Fellow"
+      "L9-L11": "Distinguished Engineer/Fellow/Researcher"
     }
     Growth_Pattern: "Influence grows through technical depth, innovation, and architectural decisions"
   - Creative Brief: Slate-800 background card with blue accent border on left edge. Track name with code icon in text-4xl. Description in text-2xl. Focus areas as bulleted list with text-xl. Key roles as compact list with level badges in blue. Growth pattern as italicized callout at bottom.
@@ -76,8 +76,19 @@ Content Breakdown:
   - Component Schema: "Key Insight Callout"
   - Content:
     Icon: "ArrowLeftRight"
-    Message: "Career paths are flexible and reversible. Transitions between tracks are encouraged based on interests and organizational needs."
+    Message: "Career paths are flexible and reversible. Transitions between tracks (IC ↔ Management) and between role categories (e.g., Data Scientist → Gen AI Engineer → ML Engineer) are encouraged based on interests and organizational needs."
   - Creative Brief: Prominent callout with purple accent background, white text. Icon with text in text-2xl. Centered horizontally with padding. Emphasizes flexibility.
+
+- Block 4b:
+  - Block Type: Text
+  - Placement: Below Block 4, full width banner
+  - Component Schema: "Role Categories Banner"
+  - Content:
+    Title: "Six Technical Role Categories"
+    Icon: "Layers"
+    Categories: "Data Engineer • Data Scientist • ML Engineer • Gen AI Engineer • AI Researcher • MLOps Engineer"
+    Note: "Each role has distinct focus areas, skill requirements, and career progression paths detailed in subsequent slides"
+  - Creative Brief: Compact banner with slate-700 background. Title in text-2xl bold with layers icon. Categories in text-xl with blue accent. Note in text-base opacity-70. Introduces role taxonomy.
 
 - Block 5:
   - Block Type: Text
